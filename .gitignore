@@ -1,0 +1,58 @@
+# Core LaTeX intermediate files
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.dvi
+*.ps
+
+# Bibliography (BibTeX / Biber)
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+*-blx.bib
+
+# Latexmk specific files (Important for your workflow)
+*.fdb_latexmk
+*.fls
+
+# Synctex (Editor to PDF synchronization)
+*.synctex.gz
+*.synctex(busy)
+*.synctex
+
+# Glossaries and Indexes
+*.glg
+*.glo
+*.gls
+*.glsdefs
+*.ist
+*.idx
+*.ilg
+*.ind
+*.acn
+*.acr
+*.alg
+
+# Beamer (Presentation) class auxiliary files
+*.nav
+*.snm
+*.vrb
+
+# Minted package (Code highlighting)
+_minted*
+
+# Final Output (Optional)
+# Most users prefer NOT to version control the PDF to keep the repo size small.
+# If you want to keep the PDF in the repo, comment out the line below.
+*.pdf
+
+# Editor and OS specific files
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
+*.bak
